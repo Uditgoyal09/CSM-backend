@@ -8,7 +8,7 @@ const mongoSanitize = require("express-mongo-sanitize");
 const app = express();
 
 // 🔐 Security headers
-app.use(helmet());
+app.use(helmet());  //
 
 // 🌍 CORS
 app.use(cors());
@@ -32,7 +32,7 @@ app.use((req, res, next) => {
 
 // ⏱ Rate limiter (DEFINE FIRST)
 const limiter = rateLimit({
-  windowMs: 15 * 60 * 1000, // 15 min
+  windowMs: 15 * 60 * 1000, // 15 min  //count in milisecond
   max: 100, // limit each IP
   message: "Too many requests, please try again later.",
 });
